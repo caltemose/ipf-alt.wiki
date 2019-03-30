@@ -4,4 +4,11 @@
 - Bundling with gulp/rollup [https://code.lengstorf.com/learn-rollup-js/](https://code.lengstorf.com/learn-rollup-js/)
 - Tiny Slider [https://github.com/ganlanyuan/tiny-slider](https://github.com/ganlanyuan/tiny-slider)
 
+# The Future/Improvements
 
+- Searchable Booths (prototype in progress)
+- Custom URLs for tracking marketing campaigns (specifically tickets)
+- Think about the usage of hero
+- Clear schedule for updates
+- Content requirement improvements
+- Visitor-focused thinking
